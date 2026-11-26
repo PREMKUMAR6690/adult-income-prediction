@@ -148,9 +148,9 @@ GitHub: https://github.com/PREMKUMAR6690
 ![Application Interface](screenshots/app-interface.png)
 
 ### 2. Application Interface 2
-![Prediction Result 1](screenshots/prediction-result-1.png)
+![Prediction Result 1](screenshots/app-interface-2.png)
 
 ### 3. Prediction Result 
-![Prediction Result 2](screenshots/prediction-result-2.png)
+![Prediction Result 2](screenshots/prediction-result.png)
 
 ⭐ If you find this project interesting, consider giving the repository a star!
