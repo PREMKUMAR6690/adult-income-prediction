@@ -144,13 +144,12 @@ GitHub: https://github.com/PREMKUMAR6690
 ---
 ## Application Screenshots
 
-### 1. Application Interface 1
-![Application Interface](screenshots/app-interface.png)
+### 1. Application Interface
+![Application Interface](app-interface.png)
 
-### 2. Application Interface 2
-![Prediction Result 1](screenshots/app-interface-2.png)
+### 2. Application Interface - Additional View
+![Application Interface 2](app-interface-2.png)
 
-### 3. Prediction Result 
-![Prediction Result 2](screenshots/prediction-result.png)
-
+### 3. Prediction Result
+![Prediction Result](prediction-result.png)
 ⭐ If you find this project interesting, consider giving the repository a star!
